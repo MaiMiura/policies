@@ -1,0 +1,14 @@
+# ==== 名称・連絡先はここだけで管理する（各ページに直接書かない）====
+# ブランド名は暫定（正式な対外ブランド名は未決裁）。変えるときはこの1行を変えて push する。
+brand: "mAI Office"
+# 問い合わせフォーム（Google フォーム）の URL。空のあいだは各ページに「設定してください」と表示される
+contact_url: ""
+# 制定日・改定日
+effective_date: ""
+
+title: "規約・プライバシー"
+lang: ja
+# GitHub Pages の公開先（リポジトリ名にブランド名を含めないことで、ブランド変更時も URL が変わらない）
+baseurl: "/policies"
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock]

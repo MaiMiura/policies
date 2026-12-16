@@ -1,0 +1,30 @@
+# 提供中のサービス一覧。共通ポリシーの「各サービスの取り扱い」の表と、トップページの一覧に使う。
+# analytics: Google アナリティクスを使っているか（実装と必ず一致させる）
+# terms / privacy: 規約・補足事項の場所（このサイト内なら / から始まるパス、アプリ内なら URL）
+- name: "イントロポン"
+  url: "https://maimiura.github.io/intropon/"
+  analytics: true
+  terms: "/apps/intropon/"
+  data: "端末のブラウザにだけ保存（当方には送信しない）"
+- name: "Birthday Cake"
+  url: "https://maimiura.github.io/Birthday-Cake/"
+  analytics: false
+  terms: "/apps/birthday-cake/"
+  data: "名前・メッセージはリンク（URL）の中に入る。当方には保存しない"
+- name: "Birthday Duel"
+  url: "https://birthday-duel-game.vercel.app/"
+  analytics: false
+  terms: "/apps/birthday-duel/"
+  data: "誕生日は端末のブラウザに保存。対戦カードを用意するため、月日だけを当方のサーバーに送る（保存しない）"
+# 怒る友達ゲームの data は、ソースコードでの確認がまだ（公開前に要確認）
+- name: "怒る友達ゲーム"
+  url: "https://okoru-tomodachi.vercel.app/"
+  analytics: false
+  terms: "/apps/okoru-tomodachi/"
+  data: "名前・写真・セリフは端末のブラウザにだけ保存（当方には送信しない）"
+- name: "名刺メルマガ名簿"
+  url: "https://meishi-mail-gray.vercel.app/"
+  analytics: false
+  terms: "https://meishi-mail-gray.vercel.app/terms"
+  privacy: "https://meishi-mail-gray.vercel.app/privacy"
+  data: "招待制。名刺の情報は利用者の Google ドライブに保存。詳細はアプリ内の補足事項"
