@@ -39,6 +39,7 @@ permalink: /privacy/
 |---|---|---|---|
 | Google LLC（Google アナリティクス） | 閲覧ページ、操作の種類、端末情報、Cookie ID など | 利用状況の分析 | [Google プライバシーポリシー](https://policies.google.com/privacy) |
 | Google LLC（YouTube の埋め込みプレーヤー。イントロポンのみ） | 閲覧ページ、端末情報、Cookie など | 動画の再生 | [Google プライバシーポリシー](https://policies.google.com/privacy) |
+| Google LLC（Google Fonts。Birthday Cake・Birthday Duel・怒る友達ゲーム） | IP アドレス、ブラウザの種類などの通信情報 | 文字（フォント）の表示 | [Google プライバシーポリシー](https://policies.google.com/privacy) |
 
 Google アナリティクスによる計測を止めたい場合は、[Google アナリティクス オプトアウト アドオン](https://tools.google.com/dlpage/gaoptout)を使えます。
 
