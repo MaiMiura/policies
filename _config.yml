@@ -2,7 +2,7 @@
 # ブランド名は暫定（正式な対外ブランド名は未決裁）。変えるときはこの1行を変えて push する。
 brand: "mAI Office"
 # 問い合わせフォーム（Google フォーム）の URL。空のあいだは各ページに「設定してください」と表示される
-contact_url: ""
+contact_url: "https://docs.google.com/forms/d/e/1FAIpQLSfRM0LeWXhkygY2WvUhY2cHqMgaVsYrjfiGDnP5eM2cUn5LhQ/viewform"
 # 制定日・改定日
 effective_date: ""
 
