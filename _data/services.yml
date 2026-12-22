@@ -8,12 +8,12 @@
   data: "端末のブラウザにだけ保存（当方には送信しない）"
 - name: "Birthday Cake"
   url: "https://maimiura.github.io/Birthday-Cake/"
-  analytics: false
+  analytics: true
   terms: "/apps/birthday-cake/"
   data: "名前・メッセージはリンク（URL）の中に入る。当方には保存しない"
 - name: "Birthday Duel"
   url: "https://birthday-duel-game.vercel.app/"
-  analytics: false
+  analytics: true
   terms: "/apps/birthday-duel/"
   data: "誕生日は端末のブラウザに保存。対戦カードを用意するため、月日だけを当方のサーバーに送る（保存しない）"
 # 怒る友達ゲーム：2026-12-19 にソースコードと公開中のサイトで確認済み（localStorage のみ・送信なし・解析なし）
