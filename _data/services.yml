@@ -16,10 +16,10 @@
   analytics: true
   terms: "/apps/birthday-duel/"
   data: "誕生日は端末のブラウザに保存。対戦カードを用意するため、月日だけを当方のサーバーに送る（保存しない）"
-# 怒る友達ゲーム：2026-12-19 にソースコードと公開中のサイトで確認済み（localStorage のみ・送信なし・解析なし）
+# 怒る友達ゲーム：2026-12-19 にソースコードと公開中のサイトで確認済み（localStorage のみ・入力内容の送信なし）。12/22 に Google アナリティクスを追加（入力内容は送らない）
 - name: "怒る友達ゲーム"
   url: "https://okoru-tomodachi.vercel.app/"
-  analytics: false
+  analytics: true
   terms: "/apps/okoru-tomodachi/"
   data: "名前・写真・セリフは端末のブラウザにだけ保存（当方には送信しない）"
 - name: "名刺メルマガ名簿"
