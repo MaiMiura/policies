@@ -23,7 +23,7 @@
   terms: "/apps/okoru-tomodachi/"
   data: "名前・写真・セリフは端末のブラウザにだけ保存（当方には送信しない）"
 - name: "クリスマスカード"
-  url: "https://nuit-de-noel-gift.vercel.app/"
+  url: "https://midnight-wish-card.vercel.app/"
   analytics: false
   terms: "/apps/christmas-card/"
   data: "名前・メッセージはリンク（URL の # 以降）の中にだけ入る。当方には送信・保存しない"
